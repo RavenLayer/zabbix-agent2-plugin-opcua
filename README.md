@@ -10,7 +10,7 @@ The plugin supports multiple OPC UA servers simultaneously using either connecti
 
 * Zabbix Agent 2 version 6.0.0 or newer
 * OPC UA server supporting the binary protocol (`opc.tcp`)
-* If building from source: Go version 1.22 or newer
+* If building from source: Go version 1.23 or newer
 
 ## Plugin Setup
 
